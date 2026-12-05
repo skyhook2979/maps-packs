@@ -1,0 +1,347 @@
+{
+ "v": 1,
+ "updated": "2026-12-05",
+ "src": "OpenStreetMap contributors (ODbL) via Geofabrik GCC extract",
+ "packs": [
+  {
+   "id": "asir",
+   "name": "منطقة عسير (أبها، خميس مشيط، النماص)",
+   "en": "Asir",
+   "bb": [
+    17.0,
+    41.0,
+    19.6,
+    44.0
+   ],
+   "kg": "packs/k_asir.kg.gz",
+   "kgsz": 5972527,
+   "kgsha": "8cb1f8f81715af2e3dd3ebefcd1e5956febef9da391483af12bb14cd69b32065",
+   "poi": "packs/p_asir.gz",
+   "poisz": 191576,
+   "poisha": "283470ff61bac9781ca7770779722b0c23084eef81109cd155a583266ab60e16"
+  },
+  {
+   "id": "jazan",
+   "name": "منطقة جازان",
+   "en": "Jazan",
+   "bb": [
+    16.3,
+    42.2,
+    17.6,
+    43.4
+   ],
+   "kg": "packs/k_jazan.kg.gz",
+   "kgsz": 3015747,
+   "kgsha": "9256393c0d1b01acc832075888c1aefed4b965cc6f9fe5132997cd79a54232a2",
+   "poi": "packs/p_jazan.gz",
+   "poisz": 148844,
+   "poisha": "5be26e324c1ff68a0b0c35b7cc26d1cdb4222878db2bc7db6dc8ab6cdac5db60"
+  },
+  {
+   "id": "najran",
+   "name": "منطقة نجران",
+   "en": "Najran",
+   "bb": [
+    17.0,
+    43.5,
+    19.5,
+    47.5
+   ],
+   "kg": "packs/k_najran.kg.gz",
+   "kgsz": 1056413,
+   "kgsha": "9873c676db36dcc39fa992835860bfb7fde6929d732907456e45aff5c084f87a",
+   "poi": "packs/p_najran.gz",
+   "poisz": 46194,
+   "poisha": "44b4c94fa86ee22a3dd2e642464e58137ad302f12035ff38d3cabc33f0a5ae87"
+  },
+  {
+   "id": "baha",
+   "name": "منطقة الباحة",
+   "en": "Al Baha",
+   "bb": [
+    19.4,
+    40.8,
+    20.9,
+    42.2
+   ],
+   "kg": "packs/k_baha.kg.gz",
+   "kgsz": 1752707,
+   "kgsha": "f8b38b26acd20ddce19d584af151486e3b1769c7dbc7f99fcacafb2f18e191b1",
+   "poi": "packs/p_baha.gz",
+   "poisz": 41747,
+   "poisha": "1aa895a4db173a34fe1e8ddfc74d6bb35402531b2333a719378971d7d2d06138"
+  },
+  {
+   "id": "makkah",
+   "name": "مكة المكرمة وجدة والطائف",
+   "en": "Makkah-Jeddah-Taif",
+   "bb": [
+    20.8,
+    38.9,
+    23.0,
+    41.0
+   ],
+   "kg": "packs/k_makkah.kg.gz",
+   "kgsz": 6906676,
+   "kgsha": "5d1766b1662a7040715ad379e6dcc0d1107d7a86c59b46bfba99713e55eb92ec",
+   "poi": "packs/p_makkah.gz",
+   "poisz": 437587,
+   "poisha": "de3c7856213ed97b4da104053c97f67fc5e4717db3a56b9eddff978c7d9c3058"
+  },
+  {
+   "id": "madinah",
+   "name": "المدينة المنورة وينبع",
+   "en": "Madinah",
+   "bb": [
+    23.8,
+    37.8,
+    25.8,
+    40.8
+   ],
+   "kg": "packs/k_madinah.kg.gz",
+   "kgsz": 2545973,
+   "kgsha": "a709ec714b531ca5481d7fb570b9f89bed6f0bf605a509e882d406400a9aeac5",
+   "poi": "packs/p_madinah.gz",
+   "poisz": 185043,
+   "poisha": "9b8b0bc93df32cb9245c87da0b00006802f86f0fdb797bf5ad50136fdebca1d9"
+  },
+  {
+   "id": "riyadh",
+   "name": "منطقة الرياض",
+   "en": "Riyadh",
+   "bb": [
+    23.8,
+    45.5,
+    26.0,
+    48.0
+   ],
+   "kg": "packs/k_riyadh.kg.gz",
+   "kgsz": 7537467,
+   "kgsha": "d10a6195c757f54197898ffaf780ee813f050786b4d7e978d0b18b5d1323b28c",
+   "poi": "packs/p_riyadh.gz",
+   "poisz": 1416769,
+   "poisha": "d48503465cf4499bb238a0133b80e6ba47bb480a0ab8440136f401ad34469202"
+  },
+  {
+   "id": "eastern",
+   "name": "المنطقة الشرقية (الدمام، الخبر، الأحساء)",
+   "en": "Eastern",
+   "bb": [
+    25.0,
+    48.8,
+    28.6,
+    50.9
+   ],
+   "kg": "packs/k_eastern.kg.gz",
+   "kgsz": 7733085,
+   "kgsha": "f7679078334aa9e3754c7fa0fe871b4e77ed3973745a4c02bda590915bb52385",
+   "poi": "packs/p_eastern.gz",
+   "poisz": 827600,
+   "poisha": "9bccdd97e889314497f981549dc325f8dfdd0eb5116b24a78d4842f1c11be69f"
+  },
+  {
+   "id": "qassim",
+   "name": "منطقة القصيم (بريدة)",
+   "en": "Qassim",
+   "bb": [
+    25.6,
+    42.6,
+    27.2,
+    45.0
+   ],
+   "kg": "packs/k_qassim.kg.gz",
+   "kgsz": 4033776,
+   "kgsha": "7a2714f2acffc55d66e0511362da0f2c8c252624ed1211a86947717d623b4df4",
+   "poi": "packs/p_qassim.gz",
+   "poisz": 235583,
+   "poisha": "e587af45c062080b52f5eefc628937dc666b4084fb202b559316081df8984f95"
+  },
+  {
+   "id": "hail",
+   "name": "منطقة حائل",
+   "en": "Hail",
+   "bb": [
+    26.5,
+    40.5,
+    28.5,
+    43.5
+   ],
+   "kg": "packs/k_hail.kg.gz",
+   "kgsz": 2275529,
+   "kgsha": "41d42b6fcfff9733d26c76920111cec19d4d8ac404f9d5355d85a44395fc375a",
+   "poi": "packs/p_hail.gz",
+   "poisz": 146570,
+   "poisha": "633b24ecb86e65aa6545ae8b0f8d1cfe3fd139e016edf4c3eaa2be5b2e5b3d5c"
+  },
+  {
+   "id": "tabuk",
+   "name": "منطقة تبوك",
+   "en": "Tabuk",
+   "bb": [
+    27.0,
+    34.8,
+    29.5,
+    38.5
+   ],
+   "kg": "packs/k_tabuk.kg.gz",
+   "kgsz": 1255534,
+   "kgsha": "fecded3fbab2ba9602df87298e81e9c648ddd659655f7613e2525668ee63b75d",
+   "poi": "packs/p_tabuk.gz",
+   "poisz": 83645,
+   "poisha": "d3943e5cfc84028b35dddd115d1a0be77c69b1d15602751e3caf92b303bc9594"
+  },
+  {
+   "id": "north",
+   "name": "الجوف والحدود الشمالية",
+   "en": "Al Jawf & Northern Borders",
+   "bb": [
+    29.0,
+    38.0,
+    32.2,
+    42.5
+   ],
+   "kg": "packs/k_north.kg.gz",
+   "kgsz": 2221413,
+   "kgsha": "372ab12d367147486f2755b4d7782cbe86553a2fde62ac3af767881702eaf381",
+   "poi": "packs/p_north.gz",
+   "poisz": 115757,
+   "poisha": "8e0e5d114e16b1984dbe45a2d816c3c8580fd1dd744c378406c17be71f5577f4"
+  },
+  {
+   "id": "qatar",
+   "name": "قطر",
+   "en": "Qatar",
+   "bb": [
+    24.4,
+    50.7,
+    26.3,
+    51.7
+   ],
+   "kg": "packs/k_qatar.kg.gz",
+   "kgsz": 6934749,
+   "kgsha": "a107ee2c5ff74884362dec94c8312e190387a0be0977eb1569c6b3f96143ce7e",
+   "poi": "packs/p_qatar.gz",
+   "poisz": 919533,
+   "poisha": "1798acb4afa7ad0ef443d7505cc240b6c71ab0b08638591c09ee52dfc216c866"
+  },
+  {
+   "id": "bahrain",
+   "name": "البحرين",
+   "en": "Bahrain",
+   "bb": [
+    25.5,
+    50.3,
+    26.4,
+    50.9
+   ],
+   "kg": "packs/k_bahrain.kg.gz",
+   "kgsz": 2992249,
+   "kgsha": "3a59299e85ef4b3f4235bc9bce891104a443fc22e8f38cca3638d6ea63ab4bf3",
+   "poi": "packs/p_bahrain.gz",
+   "poisz": 579041,
+   "poisha": "4cda95f8384c8b1d115bf675a3b939f6dbc4e3f9d2257d849c4abb664408b74e"
+  },
+  {
+   "id": "kuwait",
+   "name": "الكويت",
+   "en": "Kuwait",
+   "bb": [
+    28.4,
+    46.5,
+    30.2,
+    48.6
+   ],
+   "kg": "packs/k_kuwait.kg.gz",
+   "kgsz": 5729156,
+   "kgsha": "86d1a58c695bbd6b5b14a20f01cd4f077f74805a5490460954ef83d809a25d49",
+   "poi": "packs/p_kuwait.gz",
+   "poisz": 655952,
+   "poisha": "6a029d1c1bd88b4878a9949ea64c03dea0fcf180adefd0f0ee479a6a96def779"
+  },
+  {
+   "id": "uae_n",
+   "name": "الإمارات: دبي والشارقة والشمال",
+   "en": "UAE North",
+   "bb": [
+    24.5,
+    54.8,
+    26.2,
+    56.5
+   ],
+   "kg": "packs/k_uae_n.kg.gz",
+   "kgsz": 14603448,
+   "kgsha": "8c98bffab0934f864fa3ac4d2676f085fa943ee1eca25e1bf6f083f2e52a7555",
+   "poi": "packs/p_uae_n.gz",
+   "poisz": 1614375,
+   "poisha": "a229a3c2213b85c6646940b390458281eaaaf9b50d3035c0cbb69654cbae6428"
+  },
+  {
+   "id": "uae_ad",
+   "name": "الإمارات: أبوظبي والعين",
+   "en": "UAE Abu Dhabi",
+   "bb": [
+    22.5,
+    51.0,
+    24.6,
+    55.5
+   ],
+   "kg": "packs/k_uae_ad.kg.gz",
+   "kgsz": 6756013,
+   "kgsha": "6371dabd933b02bd6f7ece8c5d5669e2e510bbe14c0ca6ef0d9efcc2961011dd",
+   "poi": "packs/p_uae_ad.gz",
+   "poisz": 918882,
+   "poisha": "b54dac54b13cee4e45750e2cafcf3f82a9eacdc24485622fc0a985f2d810ac85"
+  },
+  {
+   "id": "om_n",
+   "name": "عُمان: مسقط والباطنة",
+   "en": "Oman North",
+   "bb": [
+    22.9,
+    56.5,
+    26.5,
+    60.0
+   ],
+   "kg": "packs/k_om_n.kg.gz",
+   "kgsz": 7048432,
+   "kgsha": "a1a4c9ab64683712c43b195786bfa66632a96f8af68b49093ff13d82f74d968b",
+   "poi": "packs/p_om_n.gz",
+   "poisz": 523044,
+   "poisha": "cb78cba20bd62c7cfa20dea634e9ffb22e007a31657383acf2a957640e4417c0"
+  },
+  {
+   "id": "om_c",
+   "name": "عُمان: الداخلية والشرقية",
+   "en": "Oman Central",
+   "bb": [
+    20.0,
+    55.0,
+    22.9,
+    60.0
+   ],
+   "kg": "packs/k_om_c.kg.gz",
+   "kgsz": 2871889,
+   "kgsha": "e029b47d4a303b9f27081dd092a03be8d98db170efa256af7e3078c13403738e",
+   "poi": "packs/p_om_c.gz",
+   "poisz": 79748,
+   "poisha": "76059e54245f894eb9b71d771398e6b18870b8ba260d7ee4795817fdd75747d7"
+  },
+  {
+   "id": "om_s",
+   "name": "عُمان: ظفار والجنوب",
+   "en": "Oman South",
+   "bb": [
+    16.6,
+    52.0,
+    20.0,
+    59.0
+   ],
+   "kg": "packs/k_om_s.kg.gz",
+   "kgsz": 2725986,
+   "kgsha": "aa7bb0eac0100f93eb273384d6dd353f77f9898bf6cdb13968fe4d960a0ca373",
+   "poi": "packs/p_om_s.gz",
+   "poisz": 111211,
+   "poisha": "d5438be6ce403f6e678fe0a50fadc9e52dd9abd1f4b21a17737d1e6b0e03df3a"
+  }
+ ]
+}
