@@ -342,6 +342,126 @@
    "poi": "packs/p_om_s.gz",
    "poisz": 111211,
    "poisha": "d5438be6ce403f6e678fe0a50fadc9e52dd9abd1f4b21a17737d1e6b0e03df3a"
+  },
+  {
+   "id": "hatay",
+   "name": "هاتاي (أنطاكية، إسكندرون، ريحانلي)",
+   "en": "Hatay",
+   "bb": [
+    35.8,
+    35.75,
+    37.1,
+    36.85
+   ],
+   "kg": "packs/k_hatay.kg.gz",
+   "kgsz": 6733396,
+   "kgsha": "18101bb26547950d118c15b52fdf15404e589e93a57fdf138c29f100ad340276",
+   "poi": "packs/p_hatay.gz",
+   "poisz": 337293,
+   "poisha": "56140deea304dca2c65cace79a8749f9fb027d40a5d9332cede4dd8d7b9e3749",
+   "x": "packs/x_hatay.json",
+   "xsz": 5090,
+   "xsha": "edd4edbfe3d3d1addf9111dbf3ad1b11711e66583c3aee51e07ba8246098c984"
+  },
+  {
+   "id": "adana",
+   "name": "أضنة (أضنة، سيحان، جيهان)",
+   "en": "Adana",
+   "bb": [
+    36.35,
+    34.95,
+    38.1,
+    36.3
+   ],
+   "kg": "packs/k_adana.kg.gz",
+   "kgsz": 7252018,
+   "kgsha": "17c1a6faecc07f6cadc3a4b6fbaa1a026cb073192c51e00ae27cfa15ff26ab0c",
+   "poi": "packs/p_adana.gz",
+   "poisz": 631662,
+   "poisha": "b62e3d4d16bf0a09090a6b8294d7b83e9ca7ce91b9ae04c1a3b7f38aa351ae13",
+   "x": "packs/x_adana.json",
+   "xsz": 18496,
+   "xsha": "9eac356be3ffabed268ec4518e7207b97c47b6786daac8d9fc3c01039b5f19ef"
+  },
+  {
+   "id": "gaziantep_kilis",
+   "name": "غازي عنتاب وكلّس",
+   "en": "Gaziantep and Kilis",
+   "bb": [
+    36.55,
+    36.6,
+    37.6,
+    38.0
+   ],
+   "kg": "packs/k_gaziantep_kilis.kg.gz",
+   "kgsz": 8329401,
+   "kgsha": "e6d1e36d05deb237c3afcbd9fa83d7ecc46d156df8ccf7499064abc550f75c96",
+   "poi": "packs/p_gaziantep_kilis.gz",
+   "poisz": 326736,
+   "poisha": "f1a041f5c34fe8ec527a0b07a121d44ee3cf21b02ba9294f9a6fc34b9085b5c3",
+   "x": "packs/x_gaziantep_kilis.json",
+   "xsz": 7874,
+   "xsha": "313ce9b99bd735261107c07b764e098fdfe61c5c9fe13d946ec87e7f64cc55c8"
+  },
+  {
+   "id": "osmaniye_maras",
+   "name": "عثمانية وكهرمان مرعش",
+   "en": "Osmaniye and Maras",
+   "bb": [
+    36.9,
+    36.0,
+    38.3,
+    37.6
+   ],
+   "kg": "packs/k_osmaniye_maras.kg.gz",
+   "kgsz": 11281813,
+   "kgsha": "74291486604be9538b35e49b4cf9ec42430da40856ff79f0af05a3f0c80e5f05",
+   "poi": "packs/p_osmaniye_maras.gz",
+   "poisz": 484658,
+   "poisha": "323e629b63a8754dc46a8bf4b7234a5304f59ac94aeccceb0c9cec52bbc86a6a",
+   "x": "packs/x_osmaniye_maras.json",
+   "xsz": 6911,
+   "xsha": "ca3b87e7360a5dc833b815ebbf10943f5a9204b9399880f91d4daed278badfea"
+  },
+  {
+   "id": "mersin",
+   "name": "مرسين (مرسين، طرسوس، سيليفكه)",
+   "en": "Mersin",
+   "bb": [
+    36.0,
+    33.3,
+    37.4,
+    35.0
+   ],
+   "kg": "packs/k_mersin.kg.gz",
+   "kgsz": 5074435,
+   "kgsha": "f5879e64a1c4636c13c4dacdb795398ce39eb038c9084b92da2698b49bee43ed",
+   "poi": "packs/p_mersin.gz",
+   "poisz": 437817,
+   "poisha": "8ba15ddb837930ca857920589e4b253990516877dfdf8ed4d3f8365b2523858c",
+   "x": "packs/x_mersin.json",
+   "xsz": 4125,
+   "xsha": "78d92a628a3768d91e0454cd403ca6aa80351bc473c8567b287fd1197dc9edb4"
+  },
+  {
+   "id": "sanliurfa",
+   "name": "شانلي أورفا",
+   "en": "Sanliurfa",
+   "bb": [
+    36.6,
+    37.9,
+    38.0,
+    40.2
+   ],
+   "kg": "packs/k_sanliurfa.kg.gz",
+   "kgsz": 6665144,
+   "kgsha": "7512ea7fa9113ee8c3f02bde3213dc49c8a3667a3ed74ba0f0a8cd9a642d3bda",
+   "poi": "packs/p_sanliurfa.gz",
+   "poisz": 449944,
+   "poisha": "cd9b37d40771c0771aa42e8bbfc572f744790b99f0ebef5749f4515dce5e5537",
+   "x": "packs/x_sanliurfa.json",
+   "xsz": 3209,
+   "xsha": "258394165f402a353643032ccf78fb38a8db619eb5b83a5e3f9a917d6484fcb4"
   }
  ]
 }
