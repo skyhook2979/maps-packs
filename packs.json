@@ -463,5 +463,87 @@
    "xsz": 3209,
    "xsha": "258394165f402a353643032ccf78fb38a8db619eb5b83a5e3f9a917d6484fcb4"
   }
+ ],
+ "bm": [
+  {
+   "id": "sy_south",
+   "name": "سوريا: دمشق وريفها ودرعا والسويداء",
+   "en": "Syria south",
+   "bb": [
+    32.3,
+    35.7,
+    34.2,
+    40.2
+   ],
+   "file": "packs/bm_sy_south.vt",
+   "size": 10130360,
+   "sha": "f154d9d98519b456e937f8a4b37a0bf27cc5ffd3c20931e152f72738d2810dd7",
+   "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
+   "v": "2026-02-03"
+  },
+  {
+   "id": "sy_center",
+   "name": "سوريا: حمص وحماة وتدمر",
+   "en": "Syria centre",
+   "bb": [
+    34.2,
+    36.2,
+    35.4,
+    39.0
+   ],
+   "file": "packs/bm_sy_center.vt",
+   "size": 8023103,
+   "sha": "de130f37f84ba0b67696bb7b69d8a6f94ec52107042955ca4b752ebb584b361e",
+   "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
+   "v": "2026-02-03"
+  },
+  {
+   "id": "sy_coast",
+   "name": "سوريا: اللاذقية وطرطوس",
+   "en": "Syria coast",
+   "bb": [
+    34.6,
+    35.7,
+    35.9,
+    36.2
+   ],
+   "file": "packs/bm_sy_coast.vt",
+   "size": 4741094,
+   "sha": "4dfbe7dc4292100844315058e9ea21610736aa46eb01c080309bbcbd05c81337",
+   "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
+   "v": "2026-02-03"
+  },
+  {
+   "id": "sy_north",
+   "name": "سوريا: حلب وإدلب",
+   "en": "Syria north",
+   "bb": [
+    35.4,
+    35.8,
+    37.0,
+    39.0
+   ],
+   "file": "packs/bm_sy_north.vt",
+   "size": 14333471,
+   "sha": "d21df3769f6161a49e54b50acc1326bdf609529e960e5ec5bd932c6f90ab2963",
+   "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
+   "v": "2026-02-03"
+  },
+  {
+   "id": "sy_east",
+   "name": "سوريا: الرقة ودير الزور والحسكة",
+   "en": "Syria east",
+   "bb": [
+    34.2,
+    39.0,
+    37.4,
+    42.4
+   ],
+   "file": "packs/bm_sy_east.vt",
+   "size": 8171778,
+   "sha": "37eae25e4a0e9d8fe6e6c140642ffe5edaf31f9fd9fd00fd91adaa9e6a28c8f3",
+   "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
+   "v": "2026-02-03"
+  }
  ]
 }
