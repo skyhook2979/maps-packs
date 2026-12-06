@@ -544,6 +544,102 @@
    "sha": "37eae25e4a0e9d8fe6e6c140642ffe5edaf31f9fd9fd00fd91adaa9e6a28c8f3",
    "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
    "v": "2026-02-03"
+  },
+  {
+   "id": "tr_hatay",
+   "name": "مباني هاتاي (أنطاكية، إسكندرون، ريحانلي)",
+   "en": "Buildings Hatay",
+   "bb": [
+    35.8,
+    35.75,
+    37.1,
+    36.85
+   ],
+   "file": "packs/bm_tr_hatay.vt",
+   "size": 1308286,
+   "sha": "69f25899db6171ea0be44bce28e7c4cdbd57861a05e1e8a7ac2b5f17ee7aeb17",
+   "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
+   "v": "2026-02-03"
+  },
+  {
+   "id": "tr_adana",
+   "name": "مباني أضنة (أضنة، سيحان، جيهان)",
+   "en": "Buildings Adana",
+   "bb": [
+    36.35,
+    34.95,
+    38.1,
+    36.3
+   ],
+   "file": "packs/bm_tr_adana.vt",
+   "size": 5211461,
+   "sha": "5f7077cd9d392e377323612bf3eceda88889b55204ac3d654b80bb5071f507d8",
+   "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
+   "v": "2026-02-03"
+  },
+  {
+   "id": "tr_gaziantep_kilis",
+   "name": "مباني غازي عنتاب وكلّس",
+   "en": "Buildings Gaziantep and Kilis",
+   "bb": [
+    36.55,
+    36.6,
+    37.6,
+    38.0
+   ],
+   "file": "packs/bm_tr_gaziantep_kilis.vt",
+   "size": 1081637,
+   "sha": "f496894c093d58152b6ff3a5a2faa24b0b1830d37c70d3830aeefae989208783",
+   "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
+   "v": "2026-02-03"
+  },
+  {
+   "id": "tr_osmaniye_maras",
+   "name": "مباني عثمانية وكهرمان مرعش",
+   "en": "Buildings Osmaniye and Maras",
+   "bb": [
+    36.9,
+    36.0,
+    38.3,
+    37.6
+   ],
+   "file": "packs/bm_tr_osmaniye_maras.vt",
+   "size": 1075740,
+   "sha": "7614d420d31ffe6c34984e6ff6e0493681d92f195b0220875f8b94fd01243d6f",
+   "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
+   "v": "2026-02-03"
+  },
+  {
+   "id": "tr_mersin",
+   "name": "مباني مرسين (مرسين، طرسوس، سيليفكه)",
+   "en": "Buildings Mersin",
+   "bb": [
+    36.0,
+    33.3,
+    37.4,
+    35.0
+   ],
+   "file": "packs/bm_tr_mersin.vt",
+   "size": 4524115,
+   "sha": "2381c758ac8392b2b58fc52910f4c04f2aedc99e01413afe9c51c5ee1d56ccd4",
+   "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
+   "v": "2026-02-03"
+  },
+  {
+   "id": "tr_sanliurfa",
+   "name": "مباني شانلي أورفا",
+   "en": "Buildings Sanliurfa",
+   "bb": [
+    36.6,
+    37.9,
+    38.0,
+    40.2
+   ],
+   "file": "packs/bm_tr_sanliurfa.vt",
+   "size": 4605852,
+   "sha": "1f9a6a69a1acaa33b8b133d76c18f8e982a8daace7e9188f8f27338d256d9f3a",
+   "src": "Microsoft Building Footprints (ODbL), duplicates of OSM removed",
+   "v": "2026-02-03"
   }
  ]
 }
