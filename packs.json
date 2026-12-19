@@ -354,11 +354,11 @@
     36.85
    ],
    "kg": "packs/k_hatay.kg.gz",
-   "kgsz": 6805773,
-   "kgsha": "0a4308fc8bc5fe183067cd73eb2b639d39554a95fab322af7596f9d2497a29ad",
+   "kgsz": 6806611,
+   "kgsha": "c1ba0167dd2ff0a1930ab938c68d6c7ac632beac663d6924c20bb56acc54dc58",
    "poi": "packs/p_hatay.gz",
-   "poisz": 337418,
-   "poisha": "31fd48cab739825d9f3006afddac48238b767b3344389b24c87c0f1c76cde2fa",
+   "poisz": 338283,
+   "poisha": "dadbc24236c2bed4f7a18f1c5c6e32cde48e1802e669564ef773dc2029d69937",
    "x": "packs/x_hatay.json",
    "xsz": 5090,
    "xsha": "edd4edbfe3d3d1addf9111dbf3ad1b11711e66583c3aee51e07ba8246098c984"
@@ -374,11 +374,11 @@
     36.3
    ],
    "kg": "packs/k_adana.kg.gz",
-   "kgsz": 7797107,
-   "kgsha": "53f82891e1edc8a39ae0ef650ebfd09c69b5a07654e1a7ee2e453eb1b45eeb6d",
+   "kgsz": 7808386,
+   "kgsha": "4648c0c3a32dfb0cf41b841cc1779b2b0c1b3d8370a9f18cf38f421ce070f1b5",
    "poi": "packs/p_adana.gz",
-   "poisz": 631801,
-   "poisha": "ded77eb66103fcea3387f105b8faa945cd1e8efc4f8f40f431c64b2bbf4d5696",
+   "poisz": 633782,
+   "poisha": "d933eb9404e1245da73c5483b3f677c23e3740dc2f049d393965ee001d74d1a1",
    "x": "packs/x_adana.json",
    "xsz": 18496,
    "xsha": "9eac356be3ffabed268ec4518e7207b97c47b6786daac8d9fc3c01039b5f19ef"
@@ -394,14 +394,14 @@
     38.0
    ],
    "kg": "packs/k_gaziantep_kilis.kg.gz",
-   "kgsz": 8462420,
-   "kgsha": "376172ed1952798646080fcf5e3de6ffe4b6c0659790f808e21c139834a411cf",
+   "kgsz": 8469355,
+   "kgsha": "0d7411840bf17f453bb6ccde5724a7acfcf182062086b31e9903a60bbf9f58fc",
    "poi": "packs/p_gaziantep_kilis.gz",
-   "poisz": 326738,
-   "poisha": "de398cd5c588e70d456cb2415e9897827c2c92fdd89006c85edc30a81bb0bd70",
+   "poisz": 332059,
+   "poisha": "8427ec6d06ace6efe2aaa7f8ee2cfbcfdd1fb14a5c9110b1df191b64d2a32b4b",
    "x": "packs/x_gaziantep_kilis.json",
-   "xsz": 7874,
-   "xsha": "313ce9b99bd735261107c07b764e098fdfe61c5c9fe13d946ec87e7f64cc55c8"
+   "xsz": 8423,
+   "xsha": "284f4a5436f84cf36d5df2879388e185b66738578cdff128a2abc7280b7260db"
   },
   {
    "id": "osmaniye_maras",
@@ -414,14 +414,14 @@
     37.6
    ],
    "kg": "packs/k_osmaniye_maras.kg.gz",
-   "kgsz": 11456468,
-   "kgsha": "12227292d4902e07ba0a1028f0e7392e338972aa809275da8b0e14a2b1e88e43",
+   "kgsz": 11468034,
+   "kgsha": "3b84ddcff2d81e9087d506fb3f16df0cd90c25ccecc31efb8177c9f5efa8a4c6",
    "poi": "packs/p_osmaniye_maras.gz",
-   "poisz": 484658,
-   "poisha": "d32b109e92f41530a750af455e6ac1c69194599232c652a1bc791b31800f6b26",
+   "poisz": 489698,
+   "poisha": "b0ffe59fb1bf748b0377deccac142c0f504af5586a1fa3dbaf2849296d1d2c46",
    "x": "packs/x_osmaniye_maras.json",
-   "xsz": 6911,
-   "xsha": "ca3b87e7360a5dc833b815ebbf10943f5a9204b9399880f91d4daed278badfea"
+   "xsz": 7008,
+   "xsha": "ffb43633af8ca28aa067602e12b47a21bcc17cd9c9905d83036e5a8c2bd0fc5c"
   },
   {
    "id": "mersin",
@@ -434,11 +434,11 @@
     35.0
    ],
    "kg": "packs/k_mersin.kg.gz",
-   "kgsz": 5256436,
-   "kgsha": "73d21f4f507872cac4747adc916256ba6e40789e79982c22d3bd95a29cd875b8",
+   "kgsz": 5273270,
+   "kgsha": "de33056f888b77951ad25dc61a67058cf67a8ca53570a5fd0c6592bb09fdb6ad",
    "poi": "packs/p_mersin.gz",
-   "poisz": 437917,
-   "poisha": "e3a32ff93cf3a5931fb28511ed68c4bca219889406e9eabd208b76b1dbd32b19",
+   "poisz": 440131,
+   "poisha": "17fccd333f3405287defda5d0acfa7dfa0ceb0259f9dac7a8c59ddd101c0aa0e",
    "x": "packs/x_mersin.json",
    "xsz": 4125,
    "xsha": "78d92a628a3768d91e0454cd403ca6aa80351bc473c8567b287fd1197dc9edb4"
@@ -454,14 +454,14 @@
     40.2
    ],
    "kg": "packs/k_sanliurfa.kg.gz",
-   "kgsz": 6891571,
-   "kgsha": "a58d5a5ef172ccd7d48122cf476217f5d45f5ef9035d3ba13676b47f80f70413",
+   "kgsz": 6892743,
+   "kgsha": "0c3067c454a596653beaa2a951b08391d2a74b5353e1c0aa64a72bc0eb2127e8",
    "poi": "packs/p_sanliurfa.gz",
-   "poisz": 449941,
-   "poisha": "4b414c7dfa306634bedadd7efa96a337e02733518679f0ab7dfaae05266e4866",
+   "poisz": 456667,
+   "poisha": "3c012d80b6c1eb480cfe04a7b79c1a527ea8b771d82f9e28f3500ed4e70d5bb9",
    "x": "packs/x_sanliurfa.json",
-   "xsz": 3209,
-   "xsha": "258394165f402a353643032ccf78fb38a8db619eb5b83a5e3f9a917d6484fcb4"
+   "xsz": 3277,
+   "xsha": "8cd7f96d9bbcb61a05e39d30859b1ec9f3b6020823eb871f3609f715b7620e33"
   }
  ],
  "bm": [
