@@ -20,8 +20,20 @@ for i in 1 2 3; do
   else code=$?; echo "download attempt $i failed ($code)"; [ "$i" -lt 3 ] && sleep $((i*10)); fi
 done
 if [ "$code" -ne 0 ]; then write_status failure; echo "refresh failed at $step (exit $code after $attempts attempts)"; exit "$code"; fi
-upstream=$(osmium fileinfo -e turkey.pbf 2>/dev/null | sed -n 's/.*timestamp=\([^ ]*\).*/\1/p' | head -1)
-[ -z "$upstream" ] && upstream=unknown
+upstream=$(python3 - <<'PY2'
+import re,urllib.request
+try:
+    h=urllib.request.urlopen('https://download.geofabrik.de/europe/turkey/',timeout=60).read().decode('utf-8','replace')
+    i=h.find('turkey-latest.osm.pbf"')
+    seg=h[i:i+2500] if i>=0 else ''
+    m=re.search(r'contains all OSM data up to\s*<time[^>]*datetime="(\d{4}-\d{2}-\d{2})',seg)
+    if not m:
+        m=re.search(r'<time[^>]*datetime="(\d{4}-\d{2}-\d{2})',seg)
+    print(m.group(1) if m else 'unknown')
+except Exception:
+    print('unknown')
+PY2
+)
 step=extract; run ex_tr.py turkey.pbf
 step=extract; run ex_fw.py turkey.pbf
 step=extract; run ex_wid.py turkey.pbf
