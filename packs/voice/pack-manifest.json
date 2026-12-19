@@ -1,0 +1,27 @@
+{
+ "version": "vosk-ar-mgb2-0.4",
+ "total_size": 333249412,
+ "sha256": "4a6500c65bbc9b9d5b9d80585f375505132332b96550988f00d0d22fc59692d7",
+ "parts": [
+  {
+   "url": "https://raw.githubusercontent.com/skyhook2979/maps-packs/main/packs/voice/vosk-model.tar.gz.part0",
+   "size": 94371840,
+   "sha256": "392c03d5af8a3b1eeda3f1683d03f4c82745f58e82c3427d9dc085ab56762541"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/skyhook2979/maps-packs/main/packs/voice/vosk-model.tar.gz.part1",
+   "size": 94371840,
+   "sha256": "56ec5f39805100353063806d700961c3123204539806a42ca1fe38f40473c1a3"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/skyhook2979/maps-packs/main/packs/voice/vosk-model.tar.gz.part2",
+   "size": 94371840,
+   "sha256": "c25e0ad70dd4e60f74b58dab4fbda8a90794e854c74dba5ef26c6b1bb4aad754"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/skyhook2979/maps-packs/main/packs/voice/vosk-model.tar.gz.part3",
+   "size": 50133892,
+   "sha256": "063474173b40f355425958a6d77a427d4d681f1e6e0a81e9eba75ebca1b1a008"
+  }
+ ]
+}
